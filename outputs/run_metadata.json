@@ -1,0 +1,8 @@
+{
+  "run_utc": "2026-11-28T02:15:57+00:00",
+  "source_max_date": "2026-11-26",
+  "chosen_model": "holt_damped",
+  "selection_rule": "lowest MAE at 30 days ahead",
+  "backtest_origins": 274,
+  "horizon_days": 90
+}

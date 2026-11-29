@@ -1,0 +1,10 @@
+ModelName,Horizon,MAE,RMSE,BiasActualMinusPredicted,ForecastOriginCount
+holt_damped,7,277.3,375.3,31.0,274
+28_day_drift,7,285.6,394.4,3.0,274
+last_value,7,335.1,491.4,128.7,274
+holt_damped,30,1006.4,1399.5,166.6,274
+28_day_drift,30,1080.9,1522.4,16.3,274
+last_value,30,1105.0,1733.1,555.1,274
+holt_damped,90,2642.0,3773.9,785.5,274
+last_value,90,2794.7,4263.1,1717.9,274
+28_day_drift,90,3250.6,4466.3,101.6,274

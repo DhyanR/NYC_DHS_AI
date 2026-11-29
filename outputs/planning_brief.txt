@@ -1,0 +1,5 @@
+As of 2026-11-26, the observed NYC DHS shelter census was 83,049.
+The selected model (holt_damped) projects 82,354 people on 2026-12-26, with an 80% range of 81,087 to 84,199.
+In 274 historical 30-day backtests, this model missed by 1,006 people on average (MAE), versus 1,105 for the 'no change' baseline.
+Scenarios add an assumed number of people per day; they are sensitivity tests, not observed admissions, exits or placements.
+This is a statistical projection from public citywide census data, not an official DHS forecast, and it does not explain causes.

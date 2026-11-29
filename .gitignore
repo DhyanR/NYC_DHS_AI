@@ -1,0 +1,17 @@
+# Python environment and caches (rebuilt with requirements.txt)
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Downloaded and processed data (re-created by running the scripts)
+data/
+
+# Secrets, if any are ever added
+.env
+
+# Editor and OS files
+.vscode/
+Thumbs.db
+.DS_Store
